@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: lightgray;
+            margin: 25px;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        form {
+            background-color: white;
+            padding: 20px;
+            width: 450px;
+        }
+
+        input, textarea {
+            margin-top: 5px;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"] {
+            padding: 5px;
+            width: 250px;
+        }
+
+        input[type="submit"],
+        input[type="reset"] {
+            padding: 6px 12px;
+            background-color: darkblue;
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form>
+        Full Name:<br>
+        <input type="text" name="name">
+        <br><br>
+
+        Roll No.:<br>
+        <input type="text" name="roll">
+        <br><br>
+
+        Class:<br>
+        <input type="text" name="class">
+        <br><br>
+
+        Mobile No.:<br>
+        <input type="tel" name="mobile">
+        <br><br>
+
+        Email ID:<br>
+        <input type="email" name="email">
+        <br><br>
+
+        Father's Name:<br>
+        <input type="text" name="father">
+        <br><br>
+
+        Address:<br>
+        <textarea name="address" rows="3" cols="35"></textarea>
+        <br><br>
+
+        Interests:<br>
+        <input type="checkbox" name="interest" value="Sports"> Sports
+        <input type="checkbox" name="interest" value="Music"> Music
+        <input type="checkbox" name="interest" value="Reading"> Reading
+        <input type="checkbox" name="interest" value="Coding"> Coding
+        <br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Reset">
+    </form>
+
+</body>
+</html>
