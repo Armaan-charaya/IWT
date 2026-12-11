@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chitkara University - Annual Cultural Fest 2026</title>
+
+    <style>
+        /* ---------- Default and Common Page Styles ---------- */
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 820px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f4f6f8;
+            color: #222222;
+        }
+
+        h1, h2, h3, h4 {
+            margin-top: 0;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .box {
+            background-color: white;
+            border: 1px solid rgb(21, 30, 147);
+            border-radius: 8px;
+            padding: 16px 20px;
+            margin-bottom: 20px;
+        }
+
+        code {
+            background-color: whitesmoke;
+            padding: 2px 5px;
+            border-radius: 4px;
+        }
+
+        nav a {
+            margin-right: 12px;
+            text-decoration: none;
+            color: rgb(21, 30, 147);
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+            margin-bottom: 16px;
+        }
+
+        th, td {
+            border: 1px solid #cccccc;
+            padding: 8px 10px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #eef2ff;
+        }
+
+        input, textarea {
+            padding: 8px;
+            width: 100%;
+            box-sizing: border-box;
+            margin-bottom: 12px;
+            border: 1px solid #888888;
+            border-radius: 4px;
+            font-family: inherit;
+        }
+
+        button {
+            padding: 10px 18px;
+            background-color: rgb(21, 30, 147);
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: rgb(15, 22, 110);
+        }
+
+        /* ---------- 1. ::before ---------- */
+        .tip::before {
+            content: "Suggestion: ";
+            color: green;
+            font-weight: bold;
+        }
+
+        /* ---------- 2. ::after ---------- */
+        .required::after {
+            content: " *";
+            color: red;
+            font-weight: bold;
+        }
+
+        /* ---------- 3. ::first-letter ---------- */
+        .drop-cap::first-letter {
+            font-size: 48px;
+            font-weight: bold;
+            color: darkblue;
+            float: left;
+            line-height: 1;
+            margin-right: 8px;
+        }
+
+        /* ---------- 4. ::first-line ---------- */
+        .intro::first-line {
+            font-weight: bold;
+            color: purple;
+        }
+
+        /* ---------- 5. ::selection ---------- */
+        .highlight::selection {
+            background-color: rgb(255, 238, 50);
+            color: rgb(215, 28, 3);
+        }
+
+        /* ---------- 6. ::marker ---------- */
+        .tracks li::marker {
+            color: rgb(54, 88, 202);
+            font-size: 20px;
+        }
+
+        /* ---------- 7. ::placeholder ---------- */
+        input::placeholder,
+        textarea::placeholder {
+            color: teal;
+            font-style: italic;
+        }
+
+        /* ---------- Bonus: Decorative ::after ---------- */
+        .underline::after {
+            content: "";
+            display: block;
+            width: 70px;
+            height: 5px;
+            background-color: orange;
+            margin-top: 6px;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="box">
+        <h1 class="underline">Chitkara University - Annual Cultural Fest 2026</h1>
+        <hr>
+        <nav aria-label="Quick Links">
+            <p>
+                <strong>Quick Links:</strong>
+                <a href="#about">About Fest</a>
+                <a href="#schedule">Event Schedule</a>
+                <a href="#media-gallery">Media Gallery</a>
+                <a href="#registration">Registration</a>
+            </p>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about" class="box">
+            <h2>About the Event</h2>
+            <p class="drop-cap">
+                EXPLORA 2026 is Chitkara University's flagship annual fest bringing together
+                students from all fields to showcase technical innovation, music, dance,
+                and campus culture across two action-packed days.
+            </p>
+            <p class="intro highlight">
+                Open to students across every department and cluster. Select this sentence with
+                your mouse to see the custom ::selection highlight in action.
+            </p>
+            <p class="tip">Check the schedule early so you do not miss parallel events.</p>
+        </section>
+
+        <section id="schedule" class="box">
+            <h2>Fest Schedule &amp; Major Attractions</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Day</th>
+                        <th>Main Theme</th>
+                        <th>Key Highlights</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Day 1</td>
+                        <td>Technical &amp; Robotics Battle</td>
+                        <td>Hackathons, Robotics Battle</td>
+                    </tr>
+                    <tr>
+                        <td>Day 2</td>
+                        <td>Performing Arts</td>
+                        <td>Battle of Bands, Dance</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>Detailed Breakdown</h3>
+            <ul class="tracks">
+                <li>
+                    <strong>Day 1: Innovation Hub</strong>
+                    <ul>
+                        <li>AI &amp; Machine Learning Track</li>
+                        <li>Cybersecurity Challenge</li>
+                    </ul>
+                </li>
+                <li>
+                    <strong>Day 2: Cultural Arena</strong>
+                    <ul>
+                        <li>Dancing</li>
+                        <li>Singing</li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+
+        <section id="media-gallery" class="box">
+            <h2>Media Gallery</h2>
+            <figure>
+                <img
+                    src="https://www.chitkara.edu.in/wp-content/uploads/2022/12/Christmas-Music-Fiesta.jpg"
+                    alt="Crowd cheering during a Chitkara University event"
+                    width="500"
+                    height="300"
+                >
+                <figcaption><em>Crowd cheering during a campus celebration.</em></figcaption>
+            </figure>
+        </section>
+
+        <section id="registration" class="box">
+            <h2>Registration</h2>
+            <form>
+                <label for="student-name" class="required">Student Name</label>
+                <input id="student-name" type="text" placeholder="Type your full name here" required>
+
+                <label for="student-email" class="required">University Email</label>
+                <input id="student-email" type="email" placeholder="name.rollno@chitkara.edu.in" required>
+
+                <label for="event-notes">Preferred Events / Notes</label>
+                <textarea id="event-notes" rows="3" placeholder="Mention your team name or event preference..."></textarea>
+
+                <button type="submit">Submit Registration</button>
+            </form>
+        </section>
+    </main>
+
+</body>
+</html>
